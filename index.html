@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="She Can Foundation - Empowering girls and women to learn, grow, and lead in a supportive community.">
+  <title>She Can Foundation | Empowering Women to Rise, Learn & Lead</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="dark-theme">
+  <canvas id="confetti-canvas"></canvas>
+
+  <header class="main-header" id="header">
+    <div class="nav-container">
+      <a href="#home" class="logo" id="nav-logo">
+        <span class="logo-accent">She</span>Can
+        <div class="logo-dot"></div>
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About Us</a>
+        <a href="#programs" class="nav-link">Programs</a>
+        <a href="#empowerment-board" class="nav-link">Empowerment Board</a>
+        <a href="#testimonials" class="nav-link">Stories</a>
+        <a href="#volunteer" class="nav-cta-mobile">Join Us</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light theme">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        <a href="#volunteer" class="nav-cta" id="nav-cta-btn">Join Us</a>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Open Navigation Menu">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section" id="home">
+      <div class="section-container hero-container">
+        <div class="hero-content">
+          <div class="hero-badge">
+            <span class="badge-icon">🌱</span> Learning Without Fear of Rejection
+          </div>
+          <h1 class="hero-title">
+            Empowering Every Woman to <span class="highlight-text">Rise, Learn,</span> and Lead.
+          </h1>
+          <p class="hero-description">
+            She Can Foundation is a welcoming NGO dedicated to breaking barriers. We provide free tech bootcamps, warm mentorship, and a safe community where students learn at their own pace—entirely free from unrealistic expectations.
+          </p>
+          <div class="hero-actions">
+            <a href="#volunteer" class="btn btn-primary" id="hero-btn-volunteer">
+              <i class="fa-solid fa-heart"></i> Become a Volunteer
+            </a>
+            <a href="#about" class="btn btn-outline" id="hero-btn-explore">
+              Explore Our Mission <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-media">
+          <div class="media-frame">
+            <img src="assets/hero.png" alt="Diverse group of young women collaborating joyfully around computers" id="hero-illustration">
+            <div class="floating-card card-1">
+              <div class="icon-circle"><i class="fa-solid fa-shield-halved"></i></div>
+              <div class="card-info">
+                <h4>Safe Zone</h4>
+                <p>100% Rejection Free</p>
+              </div>
+            </div>
+            <div class="floating-card card-2">
+              <div class="icon-circle"><i class="fa-solid fa-users"></i></div>
+              <div class="card-info">
+                <h4>Community</h4>
+                <p>1,200+ Members</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="sub-title">Who We Are</span>
+          <h2>A Support System Built Just For You</h2>
+          <p class="section-desc">We understand that the path to learning can be intimidating. Our core objective is to replace intimidation with inspiration and foster a community of endless growth.</p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text-card card-glass">
+            <div class="about-card-icon"><i class="fa-solid fa-seedling"></i></div>
+            <h3>Our Mission</h3>
+            <p>To nurture confidence and technical capability in women from all walks of life. We believe in democratizing education by delivering high-quality, practical experiences without the stress of grading, strict deadlines, or fear of failure.</p>
+          </div>
+
+          <div class="about-text-card card-glass">
+            <div class="about-card-icon"><i class="fa-solid fa-eye"></i></div>
+            <h3>Our Vision</h3>
+            <p>A world where no female student or aspiring professional holds herself back due to imposter syndrome or unrealistic entry requirements. We envision equal representation in technology, leadership, and entrepreneurship.</p>
+          </div>
+        </div>
+
+        <h3 class="pillars-title">The Four Pillars of She Can</h3>
+        <div class="pillars-grid">
+          <div class="pillar-card card-glass hover-lift">
+            <div class="pillar-num">01</div>
+            <h4>Safe Spaces</h4>
+            <p>Ask questions freely. No question is too basic, and mistakes are celebrated as milestones on the road to mastery.</p>
+          </div>
+          <div class="pillar-card card-glass hover-lift">
+            <div class="pillar-num">02</div>
+            <h4>Practical Skills</h4>
+            <p>Hands-on coding, design, and leadership projects structured specifically for real-world application.</p>
+          </div>
+          <div class="pillar-card card-glass hover-lift">
+            <div class="pillar-num">03</div>
+            <h4>Active Mentorship</h4>
+            <p>Connect with industry leaders who offer guidance, career reviews, and personal encouragement.</p>
+          </div>
+          <div class="pillar-card card-glass hover-lift">
+            <div class="pillar-num">04</div>
+            <h4>Open Opportunities</h4>
+            <p>Unlock internships, fellowships, and project cohorts designed to build portfolios risk-free.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="programs-section" id="programs">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="sub-title">What We Offer</span>
+          <h2>Explore Our Programs</h2>
+          <p class="section-desc">Choose your path and learn inside a supportive environment designed for your comfort and absolute success.</p>
+        </div>
+
+        <div class="tab-controls" id="program-tabs">
+          <button class="tab-btn active" data-tab="tech" id="tab-tech-btn">
+            <i class="fa-solid fa-code"></i> Tech & Design Bootcamps
+          </button>
+          <button class="tab-btn" data-tab="mentorship" id="tab-mentorship-btn">
+            <i class="fa-solid fa-handshake-angle"></i> 1-on-1 Mentorship
+          </button>
+          <button class="tab-btn" data-tab="circles" id="tab-circles-btn">
+            <i class="fa-solid fa-circle-nodes"></i> Confidence Circles
+          </button>
+        </div>
+
+        <div class="tab-content-container">
+          <div class="tab-pane active" id="tab-tech">
+            <div class="tab-grid">
+              <div class="tab-info">
+                <h3>Structured to build your portfolio from zero</h3>
+                <p>Our bootcamps cover web development, UX/UI design, and data basics. There are no grading structures, exams, or competitive leaderboards. We focus entirely on building projects you can show to future employers.</p>
+                <ul class="program-features">
+                  <li><i class="fa-solid fa-circle-check"></i> Project-focused, collaborative learning</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Flexible, self-paced modules</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Personalized code and design review</li>
+                </ul>
+                <a href="#volunteer" class="btn btn-primary">Enroll in Next Cohort</a>
+              </div>
+              <div class="tab-media card-glass">
+                <div class="tab-graphic font-code">
+                  <div class="code-header">
+                    <span class="dot red"></span>
+                    <span class="dot yellow"></span>
+                    <span class="dot green"></span>
+                    <span class="title">she-can-project.js</span>
+                  </div>
+                  <pre><code><span class="keyword">const</span> learner = {
+  name: <span class="string">"You"</span>,
+  confidence: <span class="string">"growing"</span>,
+  fearOfFailure: <span class="number">0</span>,
+  readyToBuild: <span class="boolean">true</span>
+};
+
+<span class="function">function</span> <span class="title">empower</span>(user) {
+  <span class="keyword">return</span> <span class="string">`✨ Ready to shine, ${user.name}!`</span>;
+}
+
+console.log(empower(learner));</code></pre>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-mentorship">
+            <div class="tab-grid">
+              <div class="tab-info">
+                <h3>Guided by mentors who genuinely care</h3>
+                <p>Get paired with women who have navigated tech, design, and business successfully. Learn from their stories, ask career questions in confidence, and receive constructive guidance with zero judgment.</p>
+                <ul class="program-features">
+                  <li><i class="fa-solid fa-circle-check"></i> Weekly 1-on-1 check-ins</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Portfolio & Resume reviews</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Warm networking guidance</li>
+                </ul>
+                <a href="#volunteer" class="btn btn-primary">Request a Mentor</a>
+              </div>
+              <div class="tab-media card-glass">
+                <div class="mentor-card-demo">
+                  <div class="mentor-avatar">👩🏽‍💻</div>
+                  <div class="mentor-details">
+                    <h4>Priya Sharma</h4>
+                    <span>Senior UX Architect & Mentor</span>
+                    <p>"We start from where you are, not where industry expectations say you should be. You've got this!"</p>
+                    <div class="mentor-badges">
+                      <span class="m-badge">Design</span>
+                      <span class="m-badge">Career Growth</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane" id="tab-circles">
+            <div class="tab-grid">
+              <div class="tab-info">
+                <h3>A safe space to discuss challenges and triumphs</h3>
+                <p>Confidence Circles are peer-led, bi-weekly discussions. We tackle topics like imposter syndrome, negotiation, work-life harmony, and navigating toxic workspaces in a completely confidential setting.</p>
+                <ul class="program-features">
+                  <li><i class="fa-solid fa-circle-check"></i> Facilitated by licensed coaches and peers</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Small, intimate breakout rooms</li>
+                  <li><i class="fa-solid fa-circle-check"></i> Deeply supportive community bond</li>
+                </ul>
+                <a href="#volunteer" class="btn btn-primary">Join a Circle</a>
+              </div>
+              <div class="tab-media card-glass">
+                <div class="circles-graphics">
+                  <div class="circle-bubble bubble-main">Confidence Circle</div>
+                  <div class="circle-bubble bubble-sub-1">No Judgment</div>
+                  <div class="circle-bubble bubble-sub-2">Shared Growth</div>
+                  <div class="circle-bubble bubble-sub-3">Kindness</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="empowerment-section" id="empowerment-board">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="sub-title">Interactive Community Wall</span>
+          <h2>The Empowerment Board</h2>
+          <p class="section-desc">Leave an encouraging message, share a goal, or write a warm welcome to new students. Select a color and post your note below.</p>
+        </div>
+
+        <div class="board-controls card-glass">
+          <form id="note-form" class="note-form">
+            <div class="form-inputs">
+              <input type="text" id="note-author" placeholder="Your Name (Optional)" max="25" aria-label="Author name">
+              <textarea id="note-text" placeholder="Write an encouraging message..." required max="120" aria-label="Note message"></textarea>
+            </div>
+            <div class="form-actions">
+              <div class="color-picker-group">
+                <span class="color-picker-label">Color:</span>
+                <div class="color-options">
+                  <button type="button" class="color-dot color-pink active" data-color="pink" aria-label="Pink note"></button>
+                  <button type="button" class="color-dot color-purple" data-color="purple" aria-label="Purple note"></button>
+                  <button type="button" class="color-dot color-blue" data-color="blue" aria-label="Blue note"></button>
+                  <button type="button" class="color-dot color-yellow" data-color="yellow" aria-label="Yellow note"></button>
+                </div>
+              </div>
+              <button type="submit" class="btn btn-accent btn-sm" id="post-note-btn">
+                <i class="fa-solid fa-thumbtack"></i> Post Note
+              </button>
+            </div>
+          </form>
+        </div>
+
+        <div class="board-canvas card-glass" id="board-canvas">
+          <div class="board-empty-state" id="board-empty-state">
+            <div class="empty-icon"><i class="fa-regular fa-lightbulb"></i></div>
+            <p>The board is currently empty. Be the first to leave an empowering message!</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="stats-section" id="stats">
+      <div class="section-container stats-grid">
+        <div class="stat-card" id="stat-card-1">
+          <div class="stat-icon"><i class="fa-solid fa-user-graduate"></i></div>
+          <h3 class="stat-number" data-target="1200">0</h3>
+          <p class="stat-label">Students Empowered</p>
+        </div>
+        <div class="stat-card" id="stat-card-2">
+          <div class="stat-icon"><i class="fa-solid fa-laptop-code"></i></div>
+          <h3 class="stat-number" data-target="25">0</h3>
+          <p class="stat-label">Free Bootcamps Conducted</p>
+        </div>
+        <div class="stat-card" id="stat-card-3">
+          <div class="stat-icon"><i class="fa-solid fa-clock"></i></div>
+          <h3 class="stat-number" data-target="4500">0</h3>
+          <p class="stat-label">Mentorship Hours</p>
+        </div>
+        <div class="stat-card" id="stat-card-4">
+          <div class="stat-icon"><i class="fa-solid fa-face-smile"></i></div>
+          <h3 class="stat-number" data-target="100">0</h3>
+          <p class="stat-label">% Rejection-Free Zone</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials-section" id="testimonials">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="sub-title">Student Success Stories</span>
+          <h2>Empowerment in Action</h2>
+          <p class="section-desc">Hear directly from the amazing students who found confidence, skills, and community with us.</p>
+        </div>
+
+        <div class="testimonials-carousel-wrapper">
+          <div class="testimonials-slider" id="testimonials-slider">
+            <div class="testimonial-slide active">
+              <div class="testimonial-content card-glass">
+                <div class="quote-mark">"</div>
+                <p class="testimonial-text">I was terrified of applying to bootcamps because they all expected advanced knowledge. She Can Foundation welcomed me as a absolute beginner. I learned web design and made lifelong friends without ever feeling judged.</p>
+                <div class="testimonial-author">
+                  <div class="author-img">👩🏻</div>
+                  <div class="author-info">
+                    <h4>Anjali Mehta</h4>
+                    <span>Web Design Cohort Graduate</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            <div class="testimonial-slide">
+              <div class="testimonial-content card-glass">
+                <div class="quote-mark">"</div>
+                <p class="testimonial-text">The 1-on-1 mentorship changed everything. My mentor helped me build my GitHub profile and mock-interviewed me with so much patience and warmth. I just landed my first developer role!</p>
+                <div class="testimonial-author">
+                  <div class="author-img">👩🏾</div>
+                  <div class="author-info">
+                    <h4>Sarah Jenkins</h4>
+                    <span>Junior Software Engineer</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-content card-glass">
+                <div class="quote-mark">"</div>
+                <p class="testimonial-text">Confidence Circles provided me with a safe space to talk about my imposter syndrome. I realized I wasn't alone, and that single realization gave me the courage to lead my own technical projects.</p>
+                <div class="testimonial-author">
+                  <div class="author-img">👩🏼</div>
+                  <div class="author-info">
+                    <h4>Sophia Rodriguez</h4>
+                    <span>Circle Participant & Tech Lead</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="carousel-nav">
+            <button class="carousel-btn prev-btn" id="carousel-prev" aria-label="Previous Slide">
+              <i class="fa-solid fa-chevron-left"></i>
+            </button>
+            <div class="carousel-dots" id="carousel-dots">
+              <span class="dot active" data-index="0"></span>
+              <span class="dot" data-index="1"></span>
+              <span class="dot" data-index="2"></span>
+            </div>
+            <button class="carousel-btn next-btn" id="carousel-next" aria-label="Next Slide">
+              <i class="fa-solid fa-chevron-right"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="volunteer-section" id="volunteer">
+      <div class="section-container volunteer-grid">
+        <div class="volunteer-intro">
+          <span class="sub-title">Join the Sisterhood</span>
+          <h2>Help Us Create Safe Spaces</h2>
+          <p>Whether you are a developer, designer, writer, or simply someone who believes in lifting others up, there is a place for you at She Can Foundation.</p>
+          
+          <div class="benefits-list">
+            <div class="benefit-item">
+              <div class="benefit-icon"><i class="fa-solid fa-heart-pulse"></i></div>
+              <div>
+                <h4>Make an Immediate Impact</h4>
+                <p>Support girls in finding their voice and code competence.</p>
+              </div>
+            </div>
+            <div class="benefit-item">
+              <div class="benefit-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+              <div>
+                <h4>Grow Your Leadership</h4>
+                <p>Gain mentorship experience and co-facilitate exciting workshops.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="volunteer-form-wrapper card-glass" id="form-card">
+          <h3 class="form-title">Join Our Community</h3>
+          <p class="form-subtitle">Fill out the form below, and we will get back to you with warmth.</p>
+          
+          <form id="volunteer-form" novalidate>
+            <div class="form-group">
+              <label for="v-name">Full Name</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-user"></i>
+                <input type="text" id="v-name" placeholder="Jane Doe" required>
+              </div>
+              <span class="error-msg" id="name-error">Please enter your name.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="v-email">Email Address</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email" id="v-email" placeholder="jane@example.com" required>
+              </div>
+              <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="v-interest">Your Interest</label>
+              <div class="input-wrapper">
+                <i class="fa-solid fa-star"></i>
+                <select id="v-interest" required>
+                  <option value="" disabled selected>Select an area of interest...</option>
+                  <option value="learner">Join as a Student / Learner</option>
+                  <option value="tech-mentor">Become a Tech Mentor (Web/Design)</option>
+                  <option value="career-coach">Become a Career/Confidence Coach</option>
+                  <option value="community-volunteer">Become a Community Volunteer</option>
+                </select>
+              </div>
+              <span class="error-msg" id="interest-error">Please select your primary interest.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="v-message">Tell Us About Yourself</label>
+              <div class="input-wrapper text-area-wrapper">
+                <textarea id="v-message" placeholder="What are your goals or how would you like to contribute? We'd love to hear your story." rows="4" required></textarea>
+              </div>
+              <span class="error-msg" id="message-error">Please share a small note about yourself.</span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="volunteer-submit-btn">
+              Send My Application <i class="fa-solid fa-paper-plane"></i>
+            </button>
+          </form>
+
+          <div class="form-success-state" id="form-success-state" style="display: none;">
+            <div class="success-icon-circle"><i class="fa-solid fa-check"></i></div>
+            <h3>Thank you, <span id="submitted-name">Jane</span>!</h3>
+            <p>Your details have reached us successfully. We are reviewing applications with love and care and will reach out to you within 24-48 hours.</p>
+            <p class="success-sub">Welcome to a community that has your back. 💜</p>
+            <button type="button" class="btn btn-outline btn-sm" id="reset-form-btn">Submit Another Form</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="main-footer">
+    <div class="section-container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="logo">
+          <span class="logo-accent">She</span>Can
+          <div class="logo-dot"></div>
+        </a>
+        <p class="footer-tagline">Providing support, building competence, and engineering spaces where every woman can rise without fear.</p>
+        <div class="social-links">
+          <a href="https://www.linkedin.com/company/shecanfoundation/" aria-label="Follow us on LinkedIn" class="social-btn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://www.instagram.com/shecanfoundation.ngo" aria-label="Follow us on Instagram" class="social-btn"><i class="fa-brands fa-instagram"></i></a>
+          <p>Email: president@shecanfoundation.org</p>
+          <p>Contact: +91- 8283841830</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#programs">Programs</a></li>
+          <li><a href="#empowerment-board">Empowerment Board</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links">
+        <h4>Get Involved</h4>
+        <ul>
+          <li><a href="#volunteer">Join as Student</a></li>
+          <li><a href="#volunteer">Become a Mentor</a></li>
+          <li><a href="#volunteer">Volunteer with Us</a></li>
+          <li><a href="#about">Our Pillars</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Stay Inspired</h4>
+        <p>Subscribe to our warm monthly newsletter with resources, stories, and zero spam.</p>
+        <form class="newsletter-form" id="newsletter-form" onsubmit="event.preventDefault(); alert('Thank you for subscribing! 💜'); this.reset();">
+          <input type="email" placeholder="email@example.com" aria-label="Newsletter email" required>
+          <button type="submit" class="btn btn-accent" aria-label="Subscribe to newsletter"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="section-container bottom-container">
+        <p>&copy; 2026 She Can Foundation. All rights reserved.</p>
+        <p class="love-note">Handcrafted with <i class="fa-solid fa-heart pulse-heart"></i> for students everywhere.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
